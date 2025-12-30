@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+.header {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, rgb(141, 32, 251), rgb(210, 174, 246));
+    color: #fff;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.header h6 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+.header button {
+    background: gold;
+    color: black;
+    border: none;
+    padding: 0.8rem 2rem;
+    margin: 0.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.header button:hover {
+    background: white;
+    color: rgb(141, 32, 251);
+}
+
+
+section {
+    padding: 3rem 8%;
+}
+
+section h3 {
+    color: rgb(141, 32, 251);
+    margin-bottom: 2rem;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+}
+
+.container div {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.container div:hover {
+    transform: translateY(-8px);
+}
+
+.container i {
+    font-size: 3rem;
+    color: rgb(141, 32, 251);
+    margin-bottom: 1rem;
+}
+
+.container h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.container h4 {
+    font-size: 1rem;
+    color: #555;
+}
+
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    padding: 4rem 8%;
+    background: linear-gradient(135deg, rgb(210, 174, 246), rgb(141, 32, 251));
+    color: #fff;
+}
+
+footer .image img {
+    max-width: 400px;
+    width: 100%;
+}
+
+footer .box {
+    max-width: 500px;
+    margin-top: 2rem;
+}
+
+footer .box h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+footer .box h3 {
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+footer .box button {
+    background: gold;
+    color: black;
+    border: none;
+    padding: 0.8rem 2rem;
+    margin-top: 2rem;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+footer .box button:hover {
+    background: white;
+    color: rgb(141, 32, 251);
+}
+
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2rem;
+    }
+
+    .header h6 {
+        font-size: 1rem;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer .box {
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 1.6rem;
+    }
+
+    .header button {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.9rem;
+    }
+
+    .container div {
+        padding: 1.5rem;
+    }
+}
